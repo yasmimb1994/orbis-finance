@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#062B3A">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Orbis Finance">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Orbis Finance</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icons/icon-192.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <img src="assets/logo/orbis-logo.svg" alt="Orbis Finance">
+        <div>
+          <strong>Orbis</strong>
+          <span>Finance</span>
+        </div>
+      </div>
+      <nav class="nav" aria-label="Navegação principal">
+        <button type="button" class="nav-item active" data-view="dashboard">Dashboard</button>
+        <button type="button" class="nav-item" data-view="receitas">Receitas</button>
+        <button type="button" class="nav-item" data-view="despesas">Gastos Fixos</button>
+        <button type="button" class="nav-item" data-view="cartoes">Cartões</button>
+        <button type="button" class="nav-item" data-view="dividas">Dívidas</button>
+        <button type="button" class="nav-item" data-view="reserva">Reserva</button>
+        <button type="button" class="nav-item" data-view="investimentos">Investimentos</button>
+        <button type="button" class="nav-item" data-view="viagens">Férias / Viagens</button>
+        <button type="button" class="nav-item" data-view="relatorios">Relatórios</button>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button type="button" class="icon-button menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+        <button type="button" class="button ghost back-button" id="backButton" disabled>Voltar</button>
+        <div>
+          <p class="eyebrow">Controle financeiro pessoal</p>
+          <h1 id="pageTitle">Dashboard</h1>
+        </div>
+        <div class="top-actions">
+          <button type="button" class="button ghost" id="backupButton">Backup JSON</button>
+          <label class="button ghost file-action">
+            Restaurar
+            <input type="file" id="restoreInput" accept="application/json">
+          </label>
+        </div>
+      </header>
+
+      <section class="alerts" id="alerts"></section>
+      <section class="toast" id="toast" role="status" aria-live="polite"></section>
+
+      <section class="view active" id="dashboard"></section>
+      <section class="view" id="receitas"></section>
+      <section class="view" id="despesas"></section>
+      <section class="view" id="cartoes"></section>
+      <section class="view" id="dividas"></section>
+      <section class="view" id="reserva"></section>
+      <section class="view" id="investimentos"></section>
+      <section class="view" id="viagens"></section>
+      <section class="view" id="relatorios"></section>
+    </main>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
